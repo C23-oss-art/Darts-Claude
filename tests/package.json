@@ -1,0 +1,1 @@
+{"name":"dartslip-validation","version":"1.0.0","private":true,"scripts":{"test":"node run.js","check":"node check.js"}}
